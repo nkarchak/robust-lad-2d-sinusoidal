@@ -15,10 +15,10 @@ $$y(m, n) = \sum_{k=1}^{p} \Big( A_k \cos(\lambda_k m + \mu_k n) + B_k \sin(\lam
 | Noise Regime | LSE Amplitude RMSE | LAD Amplitude RMSE | LSE Frequency RMSE | LAD Frequency RMSE |
 | :--- | :---: | :---: | :---: | :---: |
 | **Gaussian $\mathcal{N}(0, 1)$** | **0.2095** | 0.2685 | **0.0062** | 0.0073 |
-| **Student-$t$ ($\text{df}=2$, heavy-tailed)** | 0.6568 | **0.2355** | 0.0195 | **0.0080** |
+| **Student-*t* ($\text{df}=2$, heavy-tailed)** | 0.6568 | **0.2355** | 0.0195 | **0.0080** |
 | **10% Cauchy Contamination** | 2.3186 | **0.1340** | 0.0554 | **0.0039** |
 
-Under pure Gaussian errors, `LSE` achieves slightly tighter asymptotic efficiency, whereas under heavy-tailed Student-$t$ and Cauchy-contaminated regimes `LAD` maintains stable recovery (`~17x` lower amplitude RMSE under 10% Cauchy contamination).
+Under pure Gaussian errors, `LSE` achieves slightly tighter asymptotic efficiency, whereas under heavy-tailed Student-*t* and Cauchy-contaminated regimes `LAD` maintains stable recovery (`~17x` lower amplitude RMSE under 10% Cauchy contamination).
 
 ![LSE vs LAD Amplitude RMSE](assets/lse_vs_lad_rmse.png)
 

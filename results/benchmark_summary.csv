@@ -1,0 +1,4 @@
+noise_regime,lse_amp_rmse,lad_amp_rmse,lse_freq_rmse,lad_freq_rmse
+"Gaussian N(0,1)",0.2095,0.2685,0.0062,0.0073
+Student-t (df=2),0.6568,0.2355,0.0195,0.008
+10% Cauchy Mix,2.3186,0.134,0.0554,0.0039
